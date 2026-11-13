@@ -1,9 +1,6 @@
 {
   pkgs,
-  username,
-  settings,
   config,
-  lib,
   ...
 }: let
   plugins = {
@@ -227,7 +224,7 @@ in {
     #   zstyle ':autocomplete:*' widget-style menu-select
     # '';
 
-    initExtra = with plugins; ''
+    initContent = with plugins; ''
       eval "$(ssh-agent -s)"
       # PLUGINS----------------------------------------------------------------
       ${sandboxd.init}
