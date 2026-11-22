@@ -139,11 +139,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794278858,
-        "narHash": "sha256-rkrJwLgLSHBnXfgoSKIDa+2LLGdTqynsV3GAxOTGhUU=",
+        "lastModified": 1795366757,
+        "narHash": "sha256-Tp4Kh4R7ID1f2mMCDlb2PiFQ/DZZsnXB2u2juWN+TT4=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "82ce401aa350502897c3f2e85f384d61cd3b0b6d",
+        "rev": "3b8140d21fa0a70b1b38c2ed29853dfe686234a6",
         "type": "github"
       },
       "original": {
@@ -155,11 +155,11 @@
     "homebrew-cask": {
       "flake": false,
       "locked": {
-        "lastModified": 1794540492,
-        "narHash": "sha256-4+6/sve9HkS9fiwbHKc+G1v4pGJ2SvqKcCJ8TomazNM=",
+        "lastModified": 1795386730,
+        "narHash": "sha256-iQgNVIzJKbni2iRcOM+2nW49U6DxfGgeo9p30UXw4ys=",
         "owner": "homebrew",
         "repo": "homebrew-cask",
-        "rev": "28c895860eb8dd52b5bbd2c07b2d541052ec1fd8",
+        "rev": "1a477a34d6e1aff42efb62c57558e3526955ea4d",
         "type": "github"
       },
       "original": {
@@ -171,11 +171,11 @@
     "homebrew-core": {
       "flake": false,
       "locked": {
-        "lastModified": 1794533118,
-        "narHash": "sha256-XIx6mVtnSmBV3Gske3KBcLITvl2ltpAMN5HdOCTHD2o=",
+        "lastModified": 1795385494,
+        "narHash": "sha256-kIAPZznA+gUzZ7mhylIK2tLDgy/WaPibM8rlwClS3qc=",
         "owner": "homebrew",
         "repo": "homebrew-core",
-        "rev": "afdee9d9ff7929af272d36ff5887e24f83b751d8",
+        "rev": "dea0bd0deb1c1a4c0625f393ebc462af91fb951f",
         "type": "github"
       },
       "original": {
@@ -216,11 +216,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1793418699,
-        "narHash": "sha256-+RpTlcdh9KqZ+ZiLkNSTvibQWm935EcIdBzRPCTFsrQ=",
+        "lastModified": 1795373241,
+        "narHash": "sha256-Gd1+Oaj8nS+p1qLpKk4MGv/qGh62+lTkX4262e2UDgc=",
         "owner": "LnL7",
         "repo": "nix-darwin",
-        "rev": "ff0e21a414d4547183396da1b44a66f2577b65e9",
+        "rev": "663d8b962a11cda261b6e9f14e03911fac94baf0",
         "type": "github"
       },
       "original": {
@@ -312,11 +312,11 @@
     },
     "nixpkgs_4": {
       "locked": {
-        "lastModified": 1794495034,
-        "narHash": "sha256-E0hYoioqUtM2XmPPvYYpJgdADF5AW9oOoPSEiM9dTHQ=",
+        "lastModified": 1795249095,
+        "narHash": "sha256-8JDgyVvWUZg5m9hNlL8Ge9aT647ng3Ukc8NPMiKNTPQ=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "2074cc672349f14240fb7ea90d509e0b643e9dd4",
+        "rev": "93a9ed0a866099a230ed5146a5bb7d16fd5c9b14",
         "type": "github"
       },
       "original": {
@@ -335,11 +335,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1793828445,
-        "narHash": "sha256-NHt8wkv3/KyGMDcDLM7IFmNXedwZLtxa/G2UdQxtkNY=",
+        "lastModified": 1795387744,
+        "narHash": "sha256-mKtJI8xE4UMal6uzb6d0ORsOR9WP+QLbijXCL8Jntdw=",
         "ref": "refs/heads/main",
-        "rev": "5d6bb02673f4d33475493663d19715d439c247f3",
-        "revCount": 136,
+        "rev": "281df50574d633dd85f4705bcb501d2721dcdb70",
+        "revCount": 161,
         "submodules": true,
         "type": "git",
         "url": "https://github.com/the-argus/nvim-config"
