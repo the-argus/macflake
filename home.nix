@@ -51,7 +51,7 @@
     (nvim-config.packages.${pkgs.system}.mkNeovim {
       viAlias = true;
       vimAlias = true;
-      latestZls = pkgs.zls;
+      latestZls = pkgs.zls_0_17;
     })
     cmake-format
 
