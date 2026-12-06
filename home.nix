@@ -29,6 +29,8 @@
 
   home.sessionVariables = {
     EDITOR = "nvim";
+
+    ANGLE_PREFIX = "${pkgs.angle}";
   };
 
   programs.vim = {
@@ -48,6 +50,7 @@
     alacritty
     fzf
     repgrep
+    angle
     (nvim-config.packages.${pkgs.system}.mkNeovim {
       viAlias = true;
       vimAlias = true;
