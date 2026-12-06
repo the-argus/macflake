@@ -24,6 +24,14 @@
       url = "github:homebrew/homebrew-cask";
       flake = false;
     };
+    homebrew-startergo-angle = {
+      url = "github:startergo/homebrew-angle";
+      flake = false;
+    };
+    homebrew-startergo-gn = {
+      url = "github:startergo/homebrew-gn";
+      flake = false;
+    };
   };
 
   outputs = inputs @ {
@@ -36,6 +44,8 @@
     nix-homebrew,
     homebrew-cask,
     homebrew-core,
+    homebrew-startergo-angle,
+    homebrew-startergo-gn,
     ...
   }: let
     username = "argus";
@@ -63,7 +73,9 @@
         home-manager.darwinModules.home-manager
         {
           nixpkgs = {
-            config = {allowUnfree = true;};
+            config = {
+              allowUnfree = true;
+            };
           };
           home-manager.useGlobalPkgs = true;
           home-manager.useUserPackages = true;
@@ -91,6 +103,8 @@
             taps = {
               "homebrew/homebrew-core" = homebrew-core;
               "homebrew/homebrew-cask" = homebrew-cask;
+              "startergo/homebrew-angle" = homebrew-startergo-angle;
+              "startergo/homebrew-gn" = homebrew-startergo-gn;
             };
 
             # Optional: Enable fully-declarative tap management

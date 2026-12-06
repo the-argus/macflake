@@ -184,6 +184,38 @@
         "type": "github"
       }
     },
+    "homebrew-startergo-angle": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1794097989,
+        "narHash": "sha256-CnXfDm4QghWTGzzkeBBJ5xLKLPTYqHg/fW8dLJqjNnc=",
+        "owner": "startergo",
+        "repo": "homebrew-angle",
+        "rev": "fdae5a60d59139c161d077d2016ec05101fc5501",
+        "type": "github"
+      },
+      "original": {
+        "owner": "startergo",
+        "repo": "homebrew-angle",
+        "type": "github"
+      }
+    },
+    "homebrew-startergo-gn": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1792341762,
+        "narHash": "sha256-en7R4jaz/7zSSQ2Nh1b9hFRVTBKmKE/5qgKfvlxB5ZY=",
+        "owner": "startergo",
+        "repo": "homebrew-gn",
+        "rev": "022b97bcc7a1ce80dadbf5eb917774d1539fc9e3",
+        "type": "github"
+      },
+      "original": {
+        "owner": "startergo",
+        "repo": "homebrew-gn",
+        "type": "github"
+      }
+    },
     "mac-app-util": {
       "inputs": {
         "cl-nix-lite": "cl-nix-lite",
@@ -354,6 +386,8 @@
         "home-manager": "home-manager",
         "homebrew-cask": "homebrew-cask",
         "homebrew-core": "homebrew-core",
+        "homebrew-startergo-angle": "homebrew-startergo-angle",
+        "homebrew-startergo-gn": "homebrew-startergo-gn",
         "mac-app-util": "mac-app-util",
         "nix-darwin": "nix-darwin",
         "nix-homebrew": "nix-homebrew",
