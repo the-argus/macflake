@@ -216,6 +216,22 @@
         "type": "github"
       }
     },
+    "homebrew-steelbrain": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796811379,
+        "narHash": "sha256-tQdGQlz9xPjUWfcEWYXCutXegtpBwUfuFdHbqCz99bI=",
+        "owner": "steelbrain",
+        "repo": "homebrew-tap",
+        "rev": "49df0dfd5545c0b3964cd2b996797185eb762f8f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "steelbrain",
+        "repo": "homebrew-tap",
+        "type": "github"
+      }
+    },
     "mac-app-util": {
       "inputs": {
         "cl-nix-lite": "cl-nix-lite",
@@ -388,6 +404,7 @@
         "homebrew-core": "homebrew-core",
         "homebrew-startergo-angle": "homebrew-startergo-angle",
         "homebrew-startergo-gn": "homebrew-startergo-gn",
+        "homebrew-steelbrain": "homebrew-steelbrain",
         "mac-app-util": "mac-app-util",
         "nix-darwin": "nix-darwin",
         "nix-homebrew": "nix-homebrew",

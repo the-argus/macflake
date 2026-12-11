@@ -32,6 +32,10 @@
       url = "github:startergo/homebrew-gn";
       flake = false;
     };
+    homebrew-steelbrain = {
+      url = "github:steelbrain/homebrew-tap";
+      flake = false;
+    };
   };
 
   outputs = inputs @ {
@@ -46,6 +50,7 @@
     homebrew-core,
     homebrew-startergo-angle,
     homebrew-startergo-gn,
+    homebrew-steelbrain,
     ...
   }: let
     username = "argus";
@@ -105,6 +110,7 @@
               "homebrew/homebrew-cask" = homebrew-cask;
               "startergo/homebrew-angle" = homebrew-startergo-angle;
               "startergo/homebrew-gn" = homebrew-startergo-gn;
+              "steelbrain/homebrew-steelbrain" = homebrew-steelbrain;
             };
 
             # Optional: Enable fully-declarative tap management
